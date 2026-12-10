@@ -1,0 +1,12 @@
+# Model code, API and tests. Airflow is separate: requirements-airflow.txt
+mlflow==3.18.0
+scikit-learn==1.9.1
+skops==0.16.0
+numpy==2.5.5
+pandas==3.1.2
+openpyxl==3.1.5
+fastapi==0.165.2
+pydantic==2.14.4
+uvicorn==0.56.0
+httpx==0.29.0
+pytest==9.2.0
