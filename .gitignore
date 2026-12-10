@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+*.zip
+.env
+.DS_Store
+/docs/
+/notebooks/
+/data/raw/*.xlsx
+/data/raw/*.zip
